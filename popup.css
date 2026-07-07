@@ -1,0 +1,23 @@
+#ta-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.65);z-index:99999;align-items:center;justify-content:center;padding:16px}
+#ta-overlay.ta-active{display:flex}
+#ta-modal{background:#fff;border-radius:16px;width:100%;max-width:480px;padding:32px 28px;position:relative;max-height:90vh;overflow-y:auto}
+#ta-close{position:absolute;top:14px;right:16px;background:none;border:none;font-size:22px;cursor:pointer;color:#888}
+#ta-close:hover{color:#222}
+.ta-logo{font-size:12px;font-weight:700;color:#26abff;letter-spacing:1px;margin-bottom:8px}
+#ta-modal h2{font-size:21px;font-weight:700;color:#1a1a1a;margin:0 0 6px}
+#ta-modal .ta-sub{font-size:13px;color:#666;margin-bottom:22px;line-height:1.5}
+.ta-field{margin-bottom:14px}
+.ta-field label{display:block;font-size:11px;font-weight:700;color:#555;margin-bottom:5px;text-transform:uppercase;letter-spacing:0.5px}
+.ta-field input,.ta-field textarea{width:100%;padding:10px 13px;border:1.5px solid #e2e2e2;border-radius:8px;font-size:14px;color:#1a1a1a;outline:none;transition:border-color .2s;font-family:inherit;background:#fafafa;box-sizing:border-box}
+.ta-field input:focus,.ta-field textarea:focus{border-color:#26abff;background:#fff}
+.ta-field textarea{resize:vertical;min-height:85px}
+.ta-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#ta-btn{width:100%;background:#26abff;color:#fff;border:none;padding:13px;border-radius:9px;font-size:15px;font-weight:700;cursor:pointer;margin-top:4px;transition:background .2s;font-family:inherit}
+#ta-btn:hover{background:#1a95e0}
+#ta-btn:disabled{background:#90d0ff;cursor:not-allowed}
+.ta-note{font-size:11px;color:#aaa;text-align:center;margin-top:10px}
+#ta-success{display:none;text-align:center;padding:16px 0}
+#ta-success .ta-check{font-size:50px;margin-bottom:14px}
+#ta-success h3{font-size:19px;color:#1a1a1a;margin-bottom:8px}
+#ta-success p{font-size:13px;color:#666;line-height:1.6}
+@media(max-width:480px){.ta-row{grid-template-columns:1fr}#ta-modal{padding:24px 18px}}

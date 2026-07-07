@@ -1,0 +1,261 @@
+/*
+Theme Name: GeneratePress Child
+Theme URI: https://generatepress.com/
+Template: generatepress
+Author: Talha
+Description: Lightweight GeneratePress Child Theme for SEO + Performance
+Version: 1.0
+*/
+
+/* ============================================================
+   PAGE HEADER CONTAINER
+   (Sirf ye div center hai — baaki kuch nahi)
+   ============================================================ */
+.topup-page-header {
+    width: 100%;
+    display: block;
+    padding: 30px 20px 10px;
+}
+
+/* ============================================================
+   SIRF PAGE TITLE CENTER — kuch aur nahi
+   ============================================================ */
+.topup-page-title {
+    text-align: center;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    color: #1a1a2e;
+    margin: 0 0 10px 0;
+    line-height: 1.3;
+}
+
+/* ============================================================
+   SIRF BREADCRUMB CENTER — kuch aur nahi
+   ============================================================ */
+.topup-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2px;
+    font-size: 13px;
+    color: #888;
+    margin: 6px 0 20px;
+    padding: 0;
+    list-style: none;
+}
+
+.topup-breadcrumb a {
+    color: #0073aa;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.topup-breadcrumb a:hover {
+    color: #005177;
+    text-decoration: underline;
+}
+
+.topup-breadcrumb .bc-sep {
+    margin: 0 5px;
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.topup-breadcrumb .bc-current {
+    color: #555;
+    font-weight: 500;
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* ============================================================
+   FEATURED IMAGE — Single Post
+   ============================================================ */
+.post-featured-image img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: block;
+}
+
+/* ============================================================
+   ADSENSE — reserved space to prevent layout shift (CLS)
+   Google's script overrides width/height inline once the ad
+   actually loads; this min-height just holds the space before
+   that happens so surrounding content doesn't jump.
+   NOTE: adjust min-height to match your actual ad unit size(s)
+   if you know them (e.g. 250px for a 300x250 rectangle).
+   ============================================================ */
+ins.adsbygoogle {
+    display: block;
+    min-height: 250px;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 768px) {
+    .topup-page-header {
+        padding: 20px 15px 5px;
+    }
+
+    .topup-page-title {
+        font-size: 22px;
+    }
+
+    .topup-breadcrumb {
+        font-size: 12px;
+    }
+
+    .topup-breadcrumb .bc-current {
+        max-width: 180px;
+    }
+}
+
+/* ============================================================
+   PAGE SKELETON LOADER
+   ============================================================ */
+
+#topup-skeleton {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    z-index: 99999;
+    overflow: hidden;
+    transition: opacity 0.4s ease;
+}
+
+#topup-skeleton.sk-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.sk-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 30px 40px;
+}
+
+@keyframes sk-shimmer {
+    0%   { background-position: -600px 0; }
+    100% { background-position:  600px 0; }
+}
+
+.sk-title,
+.sk-breadcrumb,
+.sk-img,
+.sk-line,
+.sk-card-img,
+.sk-card-title,
+.sk-card-line {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 600px 100%;
+    animation: sk-shimmer 1.4s infinite linear;
+    border-radius: 6px;
+    display: block;
+}
+
+.sk-title {
+    width: 55%;
+    height: 38px;
+    margin: 0 auto 14px;
+    border-radius: 8px;
+}
+
+.sk-breadcrumb {
+    width: 30%;
+    height: 14px;
+    margin: 0 auto 32px;
+    border-radius: 4px;
+}
+
+.sk-img {
+    width: 100%;
+    height: 320px;
+    margin-bottom: 28px;
+    border-radius: 10px;
+}
+
+.sk-line {
+    height: 14px;
+    width: 100%;
+    margin-bottom: 12px;
+    border-radius: 4px;
+}
+
+.sk-line.w100 { width: 100%; }
+.sk-line.w90  { width: 90%;  }
+.sk-line.w85  { width: 85%;  }
+.sk-line.w80  { width: 80%;  }
+.sk-line.w75  { width: 75%;  }
+.sk-line.w70  { width: 70%;  }
+.sk-line.w60  { width: 60%;  }
+
+.sk-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 10px;
+}
+
+.sk-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sk-card-img {
+    width: 100%;
+    height: 160px;
+    border-radius: 8px;
+}
+
+.sk-card-title {
+    height: 18px;
+    width: 80%;
+    border-radius: 4px;
+}
+
+.sk-card-line {
+    height: 12px;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.sk-card-line.w70 { width: 70%; }
+
+@media (max-width: 768px) {
+    .sk-inner {
+        padding: 100px 20px 30px;
+    }
+    .sk-title {
+        width: 75%;
+        height: 28px;
+    }
+    .sk-breadcrumb {
+        width: 50%;
+    }
+    .sk-img {
+        height: 200px;
+    }
+    .sk-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sk-grid {
+        grid-template-columns: 1fr;
+    }
+}
